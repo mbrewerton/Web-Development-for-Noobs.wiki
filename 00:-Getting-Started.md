@@ -10,4 +10,4 @@ To edit HTML, a code editor is needed. Notepad can be used, but as it doesn't su
 
 **Notepad++**: [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/). Notepad++ is a big improvement on Notepad and provides a lot of extra features and plugins, but doesn't provide much in the ways of helping you code.
 
-## Getting Started - Creating our Environment
+# Getting Started - Creating our Environment
