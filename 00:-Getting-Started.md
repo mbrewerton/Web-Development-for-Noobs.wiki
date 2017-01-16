@@ -7,7 +7,8 @@ When it comes to basic HTML, however, there is no reason why any browser should 
 ## Getting Started - The Software
 To edit HTML, a code editor is needed. Notepad can be used, but as it doesn't supply things like syntax highlighting, or any other benefits, it's best to download another piece of software.
 
-*Notepad++*: [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/). Notepad++ is a big improvement on Notepad and provides a lot of extra features and plugins.
-*Visual Studio Code*: [https://code.visualstudio.com/](https://code.visualstudio.com/). My favourite tool for anything code is the Visual Studio family. I would recommend Visual Studio Code because it provides a sleeker interface and cuts out a lot of unused "gumf".
+**Notepad++**: [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/). Notepad++ is a big improvement on Notepad and provides a lot of extra features and plugins.
+
+**Visual Studio Code**: [https://code.visualstudio.com/](https://code.visualstudio.com/). My favourite tool for anything code is the Visual Studio family. I would recommend Visual Studio Code because it provides a sleeker interface and cuts out a lot of unused "gumf".
 
 ## Getting Started - Creating our Environment
