@@ -1,2 +1,0 @@
-# Basic HTML
-## Getting Started
